@@ -1,0 +1,47 @@
+.page {
+  width: 300px;
+  height: 480px;
+  background-color: #F5F2E8;
+  background-image:
+    repeating-linear-gradient(
+      0deg,
+      transparent,
+      transparent 27px,
+      rgba(0, 0, 0, 0.042) 27px,
+      rgba(0, 0, 0, 0.042) 28px
+    ),
+    repeating-linear-gradient(
+      90deg,
+      transparent,
+      transparent 27px,
+      rgba(0, 0, 0, 0.022) 27px,
+      rgba(0, 0, 0, 0.022) 28px
+    );
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+}
+
+.page-left {
+  border-radius: 8px 0 0 8px;
+}
+
+.page-right {
+  border-radius: 0 8px 8px 0;
+}
+
+.page-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(4, 1fr);
+  gap: 8px;
+  padding: 12px;
+  flex: 1;
+}
+
+.page-number {
+  text-align: center;
+  font-size: 0.7rem;
+  color: #aaa;
+  padding: 4px 8px 8px;
+}
